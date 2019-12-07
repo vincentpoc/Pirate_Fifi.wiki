@@ -1,13 +1,5 @@
-# Welcome to the Pirate_Fifi wiki!
+# Fifi et le roi des cannibales
 
-## Comment installer le jeu sur mobile
+Le papa de Fifi raconte qu'il est le roi des cannibales mais qu'il ne peut plus retourner sur l’Île car une vague géante englouti tout les bateau qui navigue dans ces eaux.
 
-* Télécharger le fichier zip sur votre ordinateur
-* Extrait le fichier APK
-* Brancher votre téléphone a votre ordinateur
-* Copier le fichier APK dans un dossier
-* Allez dans les paramètres, puis Sécurité
-* Activez les sources inconnues
-* Recherchez l’APK sur votre téléphone (à l’aide d’un explorateur de fichiers par exemple)
-* Lancez le fichier APK et suivez les instructions
-* _(Optionnel, mais conseillé)_ Désactivez les sources inconnues
+Fifi incite pour aller sur l’île car avec elle le bateau du roi des cannibales ira plus vite que la vague géante. Sera-t-elle capable de garder la navire a flot
